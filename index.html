@@ -440,4 +440,73 @@
       <article class="card" data-category="water">
         <div class="card-header">
           <div class="pillar-meta">
-            <div class="icon-box" aria-hidden="true
+            <div class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+            </div>
+            <div>
+              <span class="pillar-label">Pillar III • Off-Grid Water Security</span>
+              <span class="format-note">DIY Build Blueprints, Video Walkthroughs & Print Option</span>
+            </div>
+          </div>
+        </div>
+
+        <h2>Joseph’s Well</h2>
+        <p class="lead">A clear, step-by-step DIY build guide demonstrating how to condense and purify fresh drinking water directly from ambient air—complete with solar and battery backup options.</p>
+
+        <ul class="highlights">
+          <li><span class="check">✓</span><span>Includes printable schematics, an itemized hardware list, and step-by-step video instructions.</span></li>
+          <li><span class="check">✓</span><span>Covers off-grid solar and battery configurations so clean water production continues during grid outages.</span></li>
+          <li><span class="check">✓</span><span>Completes the essential readiness triad alongside medicinal herbs and backyard food production.</span></li>
+        </ul>
+
+        <div class="cta-row">
+          <a class="btn" href="https://uswaterrevolution.com/#aff=astaylor1400401&cam=bridge_jw" target="_blank" rel="nofollow sponsored">
+            See How Joseph’s Well Works →
+          </a>
+          <span class="btn-subtext">Instant digital plans + optional printed edition</span>
+        </div>
+      </article>
+    </main>
+
+    <section class="trust-strip" aria-label="Selection criteria">
+      <div class="trust-item">
+        <strong>Tangible Deliverables</strong>
+        <span>Physical kits, printed books & actionable blueprints</span>
+      </div>
+      <div class="trust-item">
+        <strong>Beginner Friendly</strong>
+        <span>Designed for suburban yards & home setups</span>
+      </div>
+      <div class="trust-item">
+        <strong>Official Vendor Links</strong>
+        <span>Direct checkout with vendor guarantees</span>
+      </div>
+    </section>
+
+    <footer>
+      <p><strong>Affiliate Disclosure:</strong> This curated resource guide contains affiliate links. If you choose to purchase through a link on this page, we may earn a commission at no additional cost to you. All content is provided for educational and preparedness purposes only and does not constitute medical advice.</p>
+    </footer>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll(".filter-btn");
+    const cards = document.querySelectorAll(".card");
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        buttons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const filter = btn.dataset.filter;
+
+        cards.forEach((card) => {
+          if (filter === "all" || card.dataset.category === filter) {
+            card.classList.remove("hidden");
+          } else {
+            card.classList.add("hidden");
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
