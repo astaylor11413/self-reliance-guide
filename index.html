@@ -3,145 +3,441 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>3 Practical Self-Reliance Gifts & Guides for 2027</title>
+  <title>2027 Curated Self-Reliance & Homesteading Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f7f5f0;
-      --card: #ffffff;
-      --text: #1f2922;
-      --muted: #526056;
-      --accent: #2d5a3c;
-      --accent-hover: #21442d;
-      --badge: #e6efe8;
-      --border: #dfe4dd;
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-warm: #fbfaf7;
+      --ink: #1b241e;
+      --ink-soft: #4e5b52;
+      --forest: #1f4732;
+      --forest-dark: #153323;
+      --sage-tint: #ebf1ec;
+      --gold: #a67c37;
+      --gold-tint: #f8f3e8;
+      --border: #e3e0d7;
+      --shadow-sm: 0 4px 20px rgba(27, 36, 30, 0.04);
+      --shadow-md: 0 12px 34px rgba(27, 36, 30, 0.08);
+      --radius: 18px;
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      padding: 24px 16px 48px;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      background-image: radial-gradient(circle at 50% 0%, #ffffff 0%, var(--bg) 65%);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 0 18px 64px;
     }
-    .container { max-width: 680px; margin: 0 auto; }
-    header { text-align: center; margin-bottom: 28px; }
-    .eyebrow {
-      display: inline-block;
-      background: var(--badge);
-      color: var(--accent);
+
+    .wrapper {
+      max-width: 740px;
+      margin: 0 auto;
+    }
+
+    /* Top Editorial Bar */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
       font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+
+    .topbar span.edition {
+      color: var(--forest);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: inline-block;
+    }
+
+    /* Hero Header */
+    header {
+      text-align: center;
+      padding: 44px 12px 32px;
+    }
+
+    .kicker {
+      display: inline-block;
+      background: var(--gold-tint);
+      color: var(--gold);
+      border: 1px solid rgba(166, 124, 55, 0.25);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-family: "Lora", Georgia, serif;
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+      margin-bottom: 14px;
+    }
+
+    header p {
+      max-width: 580px;
+      margin: 0 auto;
+      font-size: 1.02rem;
+      color: var(--ink-soft);
+    }
+
+    /* Filter Pills */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 30px;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink-soft);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--forest);
+      color: var(--forest);
+    }
+
+    .filter-btn.active {
+      background: var(--forest);
+      border-color: var(--forest);
+      color: #ffffff;
+    }
+
+    /* Cards */
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card.featured {
+      background: linear-gradient(180deg, #ffffff 0%, var(--surface-warm) 100%);
+      border: 1.5px solid rgba(31, 71, 50, 0.35);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .pillar-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--sage-tint);
+      color: var(--forest);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .card.featured .icon-box {
+      background: var(--forest);
+      color: #ffffff;
+    }
+
+    .pillar-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--forest);
+      display: block;
+    }
+
+    .format-note {
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+    }
+
+    .editor-badge {
+      background: var(--gold-tint);
+      color: var(--gold);
+      font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      padding: 5px 12px;
-      border-radius: 999px;
+      padding: 5px 11px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+
+    h2 {
+      font-family: "Lora", Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--ink);
       margin-bottom: 10px;
+      line-height: 1.3;
     }
-    h1 { font-size: 1.75rem; line-height: 1.25; margin-bottom: 10px; }
-    header p { color: var(--muted); font-size: 1rem; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px;
-      margin-bottom: 18px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.03);
-    }
-    .card.featured { border: 2px solid var(--accent); }
-    .tag {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      color: var(--accent);
-      background: var(--badge);
-      padding: 3px 10px;
+
+    .price-tag {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--forest);
+      background: var(--sage-tint);
+      padding: 2px 9px;
       border-radius: 6px;
-      margin-bottom: 8px;
+      vertical-align: middle;
+      margin-left: 6px;
     }
-    h2 { font-size: 1.25rem; margin-bottom: 8px; }
-    .desc { color: var(--muted); font-size: 0.95rem; margin-bottom: 14px; }
-    ul { margin: 0 0 18px 18px; color: var(--text); font-size: 0.93rem; }
-    li { margin-bottom: 6px; }
+
+    .lead {
+      color: var(--ink-soft);
+      font-size: 0.97rem;
+      margin-bottom: 18px;
+    }
+
+    .highlights {
+      list-style: none;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      margin-bottom: 22px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .highlights li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+
+    .check {
+      color: var(--forest);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
     .btn {
-      display: block;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
       width: 100%;
-      text-align: center;
-      background: var(--accent);
+      background: var(--forest);
       color: #ffffff;
       text-decoration: none;
-      font-weight: 700;
-      font-size: 1rem;
-      padding: 14px 18px;
-      border-radius: 10px;
-      transition: background 0.15s ease;
+      font-weight: 600;
+      font-size: 0.98rem;
+      letter-spacing: 0.01em;
+      padding: 15px 22px;
+      border-radius: 12px;
+      transition: background 0.2s ease, transform 0.15s ease;
     }
-    .btn:hover { background: var(--accent-hover); }
+
+    .btn:hover {
+      background: var(--forest-dark);
+    }
+
+    .btn-subtext {
+      text-align: center;
+      font-size: 0.77rem;
+      color: var(--ink-soft);
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      margin-top: 34px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      text-align: center;
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .trust-item span {
+      font-size: 0.77rem;
+      color: var(--ink-soft);
+    }
+
     footer {
+      margin-top: 32px;
       text-align: center;
       font-size: 0.78rem;
-      color: var(--muted);
-      margin-top: 28px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
+      color: var(--ink-soft);
+      line-height: 1.6;
+      padding: 0 10px;
+    }
+
+    .hidden { display: none; }
+
+    @media (max-width: 600px) {
+      .card { padding: 22px 18px; }
+      .card-header { flex-direction: column; gap: 10px; }
+      .trust-strip { grid-template-columns: 1fr; text-align: left; }
     }
   </style>
 </head>
 <body>
-  <div class="container">
+  <div class="wrapper">
+    <div class="topbar">
+      <span class="edition"><span class="dot"></span> Practical Homestead & Readiness</span>
+      <span>2026–2027 Curated Guide</span>
+    </div>
+
     <header>
-      <span class="eyebrow">2026–2027 Practical Self-Reliance Guide</span>
-      <h1>3 Practical Self-Reliance Kits & Guides Worth Keeping on Hand</h1>
-      <p>Gift-ready physical resources and DIY guides covering medicinal herbs, backyard food, and off-grid water.</p>
+      <span class="kicker">The Three Pillars of Home Resilience</span>
+      <h1>Essential Self-Reliance Kits & Manuals Worth Owning</h1>
+      <p>A curated collection of heirloom botanical seeds, small-acreage homesteading blueprints, and off-grid water systems selected for practical households.</p>
     </header>
 
-    <!-- PRODUCT 1: MEDICINAL GARDEN KIT -->
-    <article class="card featured">
-      <span class="tag">#1 Top Gift Pick • Physical Seed Kit + Guide</span>
-      <h2>The Medicinal Garden Kit ($69)</h2>
-      <p class="desc">A physical, gift-ready box containing 4,818 non-GMO heirloom seeds across 10 traditional medicinal herbs, created by survivalist and herbalist Dr. Nicole Apelian.</p>
-      <ul>
-        <li>Includes chamomile, echinacea, lavender, calendula, yarrow, feverfew, chicory, California poppy, marshmallow, and evening primrose.</li>
-        <li>Comes with a printed planting and traditional remedy guide plus two digital bonus books.</li>
-        <li>Works out to under $7 per heirloom herb variety—ideal for holiday gifting or early spring planting.</li>
-      </ul>
-      <a class="btn" href="https://medicinalseedkit.com/kit/#aff=astaylor1400401&cam=bridge_mgk" target="_blank" rel="nofollow sponsored">
-        See What’s Inside the Medicinal Garden Kit →
-      </a>
-    </article>
+    <nav class="filter-bar" aria-label="Filter resources by category">
+      <button class="filter-btn active" data-filter="all">All 3 Essentials</button>
+      <button class="filter-btn" data-filter="herbal">Botanical & Garden</button>
+      <button class="filter-btn" data-filter="homestead">Backyard Food</button>
+      <button class="filter-btn" data-filter="water">Off-Grid Water</button>
+    </nav>
 
-    <!-- PRODUCT 2: THE SELF-SUFFICIENT BACKYARD -->
-    <article class="card">
-      <span class="tag">Backyard Food & Homesteading • Physical Book</span>
-      <h2>The Self-Sufficient Backyard</h2>
-      <p class="desc">A step-by-step homesteading manual written by Ron and Johanna Melchiore—who lived off-grid for 40+ years—showing how to produce food and cut monthly utility bills on a quarter-acre lot.</p>
-      <ul>
-        <li>Covers year-round backyard food production, greenhouse layouts, rainwater harvesting, and soil building.</li>
-        <li>Designed for regular suburban or rural yards—no large farm or acreage required.</li>
-        <li>Makes a practical, tangible gift for homeowners, DIYers, and anyone looking to lower grocery and utility expenses.</li>
-      </ul>
-      <a class="btn" href="https://independentbackyard.com/my-book/#aff=astaylor1400401&cam=bridge_ssb" target="_blank" rel="nofollow sponsored">
-        Explore The Self-Sufficient Backyard →
-      </a>
-    </article>
+    <main class="cards">
+      <!-- PRODUCT 1: MEDICINAL GARDEN KIT -->
+      <article class="card featured" data-category="herbal">
+        <div class="card-header">
+          <div class="pillar-meta">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <div>
+              <span class="pillar-label">Pillar I • Botanical Apothecary</span>
+              <span class="format-note">Physical Heirloom Seed Box + Printed Guide</span>
+            </div>
+          </div>
+          <span class="editor-badge">Editor’s Top Gift Pick</span>
+        </div>
 
-    <!-- PRODUCT 3: JOSEPH'S WELL -->
-    <article class="card">
-      <span class="tag">Off-Grid Water Independence • DIY Plans & Print Option</span>
-      <h2>Joseph’s Well</h2>
-      <p class="desc">A step-by-step DIY guide showing homeowners how to collect and purify drinking water directly from the air—complete with blueprints, build videos, and a solar-and-battery power option.</p>
-      <ul>
-        <li>Includes printable schematics, a complete parts list, and step-by-step video walkthroughs.</li>
-        <li>Covers off-grid solar and battery configurations so the setup works even during power outages.</li>
-        <li>Completes the three core pillars of household self-reliance: herbs, food, and clean water.</li>
-      </ul>
-      <a class="btn" href="https://uswaterrevolution.com/#aff=astaylor1400401&cam=bridge_jw" target="_blank" rel="nofollow sponsored">
-        See How Joseph’s Well Works →
-      </a>
-    </article>
+        <h2>The Medicinal Garden Kit <span class="price-tag">$69</span></h2>
+        <p class="lead">Curated by survivalist and herbalist Dr. Nicole Apelian, this gift-ready physical kit contains 4,818 non-GMO heirloom seeds across ten foundational medicinal plants.</p>
 
-    <footer>
-      <p><strong>Affiliate Disclosure:</strong> Some links on this page are affiliate links. If you purchase through them, we may earn a commission at no extra cost to you. Information provided is for educational and preparedness purposes only and is not medical advice.</p>
-    </footer>
-  </div>
-</body>
-</html>
+        <ul class="highlights">
+          <li><span class="check">✓</span><span>Includes chamomile, echinacea, lavender, calendula, yarrow, feverfew, chicory, California poppy, marshmallow, and evening primrose.</span></li>
+          <li><span class="check">✓</span><span>Ships with a printed cultivation and traditional preparation manual plus two bonus digital reference books.</span></li>
+          <li><span class="check">✓</span><span>Costs under $7 per heirloom herb variety—suited for winter gifting or early spring seed starting.</span></li>
+        </ul>
+
+        <div class="cta-row">
+          <a class="btn" href="https://medicinalseedkit.com/kit/#aff=astaylor1400401&cam=bridge_mgk" target="_blank" rel="nofollow sponsored">
+            Inspect What’s Inside the Seed Kit →
+          </a>
+          <span class="btn-subtext">Direct to official kit page • Ships nationwide</span>
+        </div>
+      </article>
+
+      <!-- PRODUCT 2: THE SELF-SUFFICIENT BACKYARD -->
+      <article class="card" data-category="homestead">
+        <div class="card-header">
+          <div class="pillar-meta">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div>
+              <span class="pillar-label">Pillar II • Small-Lot Food & Energy</span>
+              <span class="format-note">Physical Homesteading Manual + Digital Access</span>
+            </div>
+          </div>
+        </div>
+
+        <h2>The Self-Sufficient Backyard</h2>
+        <p class="lead">Written by Ron and Johanna Melchiore after four decades living completely off-grid, this comprehensive manual shows how to turn an ordinary quarter-acre lot into a productive homestead.</p>
+
+        <ul class="highlights">
+          <li><span class="check">✓</span><span>Step-by-step plans for four-season backyard gardens, passive greenhouses, rainwater catchment, and soil regeneration.</span></li>
+          <li><span class="check">✓</span><span>Engineered specifically for suburban and modest residential yards—no rural acreage required.</span></li>
+          <li><span class="check">✓</span><span>Practical blueprint for lowering recurring grocery and household utility expenses in 2027.</span></li>
+        </ul>
+
+        <div class="cta-row">
+          <a class="btn" href="https://independentbackyard.com/my-book/#aff=astaylor1400401&cam=bridge_ssb" target="_blank" rel="nofollow sponsored">
+            Explore The Self-Sufficient Backyard →
+          </a>
+          <span class="btn-subtext">Includes project schematics & physical book options</span>
+        </div>
+      </article>
+
+      <!-- PRODUCT 3: JOSEPH'S WELL -->
+      <article class="card" data-category="water">
+        <div class="card-header">
+          <div class="pillar-meta">
+            <div class="icon-box" aria-hidden="true
